@@ -1,0 +1,9 @@
+services:
+  game-tracker:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file: .env.local
+    volumes:
+      - ./cache:/app/cache
+    restart: unless-stopped
